@@ -1,4 +1,6 @@
 title: "Yapvoon Yee"
 description: "My website"
 url: "https://yapvoonyee.github.io"
+repository: "yapvoonyee/yapvoonyee.github.io"
+baseurl: ""
 theme: minima
